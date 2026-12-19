@@ -55,7 +55,7 @@
             <div class="container">
                 <div class="section-header">
                     <h2>Kenapa Wajib Datang?</h2>
-                    <p>Empat alasan kenapa malam minggumu tidak akan terasa sepi di sini.</p>
+                    <p>Empat alasan kenapa malam minggumu tidak akan terasa sepi di sini</p>
                 </div>
 
                 <div class="cards-grid">
@@ -84,35 +84,37 @@
             <div class="container">
                 <div class="section-header">
                     <h2>Lineup Pengisi Acara</h2>
-                    <p>Pilih panggung atau jadwal tampil untuk melihat musisi favoritmu.</p>
+                    <p>Ini dia roundown untuk berdendang di panggung Jomlo Festival! </p>
                 </div>
 
                 <div class="filter-buttons" role="tablist" aria-label="Filter jadwal lineup">
                     <button class="filter-btn active" data-filter="all">Semua</button>
-                    <button class="filter-btn" data-filter="sore">Sesi Sore</button>
-                    <button class="filter-btn" data-filter="malam">Sesi Malam</button>
                 </div>
 
                 <div class="lineup-grid">
                     <article class="lineup-card" data-sesi="sore">
-                        <span class="tag">Sesi Sore &bull; 16.00 WIB</span>
-                        <h3>Senja Tanpa Balas</h3>
-                        <p>Panggung Akustik</p>
+                        <h3>LAVORA</h3>
+                        <h3>15.30 WIB</h3>
                     </article>
                     <article class="lineup-card" data-sesi="sore">
-                        <span class="tag">Sesi Sore &bull; 17.15 WIB</span>
-                        <h3>Kopi &amp; Rindu</h3>
-                        <p>Panggung Utama</p>
+                        <h3>GUYON WATON</h3>
+                        <h3>16.45 WIB</h3>
                     </article>
-                    <article class="lineup-card" data-sesi="malam">
-                        <span class="tag">Sesi Malam &bull; 19.30 WIB</span>
-                        <h3>Lampu Merah Club</h3>
-                        <p>Panggung Utama</p>
+                    <article class="lineup-card" data-sesi="sore">
+                        <h3>AFTERSHINE</h3>
+                        <h3>18.00 WIB</h3>
                     </article>
-                    <article class="lineup-card" data-sesi="malam">
-                        <span class="tag">Sesi Malam &bull; 21.00 WIB</span>
-                        <h3>Nadia &amp; The Echoes</h3>
-                        <p>Panggung Utama</p>
+                    <article class="lineup-card" data-sesi="sore">
+                        <h3>KING NASSAR</h3>
+                        <h3>19.15 WIB</h3>
+                    </article>
+                    <article class="lineup-card" data-sesi="sore">
+                        <h3>DENNY CAKNAN</h3>
+                        <h3>20.30 WIB</h3>
+                    </article>
+                    <article class="lineup-card" data-sesi="sore">
+                        <h3>NDX AKA</h3>
+                        <h3>22.00 WIB</h3>
                     </article>
                 </div>
             </div>
@@ -123,16 +125,16 @@
             <div class="container">
                 <div class="stats-grid">
                     <div class="stat-item">
-                        <h3>5.000+</h3>
+                        <h3>15.000++</h3>
                         <p>Pengunjung Edisi Lalu</p>
                     </div>
                     <div class="stat-item">
-                        <h3>12</h3>
+                        <h3>6</h3>
                         <p>Musisi &amp; Band</p>
                     </div>
                     <div class="stat-item">
-                        <h3>2</h3>
-                        <p>Panggung Tematik</p>
+                        <h3>1</h3>
+                        <p>Panggung Utama</p>
                     </div>
                     <div class="stat-item">
                         <h3>4.9/5</h3>
@@ -241,6 +243,20 @@
             </div>
         </section>
     </main>
+
+    <!-- POSTER RESMI JOMLO FEST 2026 -->
+<section id="poster" class="section">
+    <div class="container">
+        <div class="section-header">
+            <h2>Poster Resmi Jomlo Festival 2026</h2>
+            <p>Simpan posternya biar nggak ketinggalan jadwal, lineup, dan harga tiket resmi.</p>
+        </div>
+
+        <div class="poster-wrapper">
+            <img src="{{ asset('images/jomlo26.jpg') }}" alt="Poster resmi Jomlo Festival 2026 Jogja Emang Koplo">
+        </div>
+    </div>
+</section>
 
     <!-- 6. FOOTER -->
     <footer class="footer">

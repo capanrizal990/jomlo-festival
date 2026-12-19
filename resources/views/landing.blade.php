@@ -44,7 +44,8 @@
                     </div>
                 </div>
                 <div class="hero-visual">
-                    <img src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?auto=format&fit=crop&w=900&q=80" alt="Suasana panggung konser Jomlo Festival di malam hari dengan sorot lampu">
+                        <img src="{{ asset('images/jomlo_fest.jpeg') }}" alt="Suasana panggung konser Jomlo Festival">
+                    </div>
                 </div>
             </div>
         </section>
